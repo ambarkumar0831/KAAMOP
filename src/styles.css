@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Caveat", ui-cursive, cursive;
+
+  --color-background: #ffffff;
+  --color-foreground: #101c33;
+  --color-card: #ffffff;
+  --color-border: #e1e7f0;
+  --color-muted-foreground: #63718a;
+  --color-primary-foreground: #ffffff;
+  --color-destructive: #e5484d;
+
+  --color-navy: #12224a;
+  --color-teal: #0e9f8f;
+  --color-saffron: #f5a623;
+  --color-sky: #e9f1fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.input {
+  width: 100%;
+  border-radius: 9999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+  padding: 0.9rem 1.1rem;
+  font-size: 0.95rem;
+  color: var(--color-foreground);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--color-teal);
+}
+
+.input::placeholder {
+  color: var(--color-muted-foreground);
+}

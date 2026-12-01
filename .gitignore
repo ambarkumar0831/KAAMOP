@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+src/routeTree.gen.ts
+.vercel
+.vercel-global
+.tanstack
+.trae-html-share-packages
+preview-server.mjs
